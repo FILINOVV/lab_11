@@ -46,7 +46,7 @@ public class CrudTests : IAsyncLifetime
         var results = await Crud.Read("no"); // ищем по слову "no"
 
         // Assert
-        Assert.Equal(2, results.Count); // должно быть 2 заметки
+        Assert.Equal(2, results.Count);
     }
 
     [Fact]
